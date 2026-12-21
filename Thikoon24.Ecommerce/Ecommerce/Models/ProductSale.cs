@@ -1,4 +1,6 @@
-﻿namespace Ecommerce.Api.Models;
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace Ecommerce.Api.Models;
 
 public class ProductSale
 {
@@ -8,5 +10,6 @@ public class ProductSale
     public Sale Sale { get; set; } = null!;
 
     public int ProductQuantity { get; set; }
+    [Precision(18, 2)]
     public decimal ProductPrice { get; set; }
 }
